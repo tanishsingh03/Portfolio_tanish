@@ -402,8 +402,8 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     detail: 'Achieved Top 10 finishes in 7+ national hackathons spanning backend architecture, real-time systems, and applied AI.',
   },
   {
-    metric: '2nd',
-    title: 'Runner-Up — Joget Codeless Hackathon',
+    metric: '3rd',
+    title: 'Third Prize — CodeLess AI Hackathon with Joget',
     detail: 'Built SafeCampus AI, winning Third Prize (₹10,000) at the CodeLess AI Hackathon with Joget at Chitkara University for rapid product execution and practical campus safety workflows.',
     image: '/assets/aistudio/Screenshot_2026-06-22_at_10.14.20_PM_80fb841f.png',
     imageAlt: 'Tanish Singh and teammates holding the ₹10,000 Third Prize cheque at the CodeLess AI Hackathon with Joget at Chitkara University',

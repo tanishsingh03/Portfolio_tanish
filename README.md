@@ -1,20 +1,40 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Tanish Singh — Backend Engineer Portfolio
 
-# Run and deploy your AI Studio app
+Personal portfolio website built with React 19, TypeScript, Vite, and Tailwind CSS v4.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/98bd923d-6f1e-428f-99d7-d137f88b2809
+- Curated project showcase with category filters, interactive modals, and live GitHub repository explorer (with verified static fallback).
+- Interactive architecture flow explorer for OrderMitra, HospIntel, and HireHub.
+- Engineering principles, categorized tech stack, achievements with lightbox view, and downloadable resume.
+- Light/dark theme toggle persisted in `localStorage`.
+- Contact section with one-click email copy and pre-filled message composer.
 
-## Run Locally
+## Local Development
 
-**Prerequisites:**  Node.js
+**Prerequisites:** Node.js 18+
 
+```bash
+npm install
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The dev server runs at `http://localhost:3000`.
+
+## Build & Typecheck
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+The production bundle is generated in `dist/`.
+
+## Deployment
+
+This is a static Vite SPA and can be deployed directly with zero environment variables required:
+
+- **Vercel:** Import the repository, keep the default Vite preset (`npm run build`, output directory `dist`), and deploy.
+- **Netlify:** Connect the repository with build command `npm run build` and publish directory `dist`.
+- **Cloudflare Pages:** Use framework preset `Vite` (`npm run build`, output directory `dist`).
