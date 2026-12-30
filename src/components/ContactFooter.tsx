@@ -1,13 +1,8 @@
 import { useState, type FormEvent } from 'react';
-import { ArrowUpRight, Check, Copy, Moon, Send, Sun } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Send } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 
-interface ContactFooterProps {
-  theme: 'light' | 'dark';
-  onToggleTheme: () => void;
-}
-
-export function ContactFooter({ theme, onToggleTheme }: ContactFooterProps) {
+export function ContactFooter() {
   const [copied, setCopied] = useState(false);
   const [name, setName] = useState('');
   const [subject, setSubject] = useState('');
@@ -215,15 +210,6 @@ export function ContactFooter({ theme, onToggleTheme }: ContactFooterProps) {
             >
               LeetCode
             </a>
-            <button
-              type="button"
-              onClick={onToggleTheme}
-              aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
-              className="inline-flex items-center gap-1.5 text-sm text-[#52524E] dark:text-[#A1A1AA] hover:text-[#141413] dark:hover:text-[#F4F4F1] transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D4ED8] rounded-sm"
-            >
-              {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-              <span>{theme === 'dark' ? 'Light mode' : 'Dark mode'}</span>
-            </button>
           </div>
         </div>
       </div>

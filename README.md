@@ -7,7 +7,7 @@ Personal portfolio website built with React 19, TypeScript, Vite, and Tailwind C
 - Curated project showcase with category filters, interactive modals, and live GitHub repository explorer (with verified static fallback).
 - Interactive architecture flow explorer for OrderMitra, HospIntel, and HireHub.
 - Engineering principles, categorized tech stack, achievements with lightbox view, and downloadable resume.
-- Light/dark theme toggle persisted in `localStorage`.
+- Dark-mode-first interface with responsive layout and smooth scroll reveals.
 - Contact section with one-click email copy and pre-filled message composer.
 
 ## Local Development
